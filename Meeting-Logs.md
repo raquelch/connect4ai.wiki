@@ -9,7 +9,7 @@ This is where we will keep track of our meetings weekly.
 
 **9/20**
 
-**Week of 9/23 - 9/27 **
+**Week of 9/23 - 9/27**
 
 **9/23**
 
