@@ -1,5 +1,4 @@
-User Stories and Prioritization
-***
+**User Stories and Prioritization**
 
 1:
 Title: Create Connect 4 app
@@ -27,8 +26,8 @@ Priority: 3
 Units (Story Points): 5
 Create and design a webpage that will host and display the connect 4 game.
  
-Iterations
-***
+**Iterations**
+
 Hours per Unit: 1
 Hours per Week: 20
 
