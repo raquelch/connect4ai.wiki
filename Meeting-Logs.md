@@ -9,10 +9,12 @@ This is where we will keep track of our meetings weekly.
 **9/18**
 
 **9/20**
+* Met with Dr.Han and discussed what will be included in the user stories, as well as what each member plans to do on the project in the future. 
 
 **Week of 9/23 - 9/27**
 
 **9/23**
+*Met in our team and discussed what will be included in the code design, and how we will format it.
 
 **9/25**
 
