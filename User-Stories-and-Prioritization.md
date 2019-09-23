@@ -5,21 +5,25 @@ Title: Create Connect 4 app
 Priority: 1
 Units (Story Points): 30
 Create the initial connect 4 game
+
 2:
 Title: Create MinMax algorithm
 Priority: 1
 Units (Story Points): 40
 Add MinMax algorithm to connect 4 game to allow a player vs ai gameplay
+
 3:
 Title: Add algorithm to app
 Priority: 2
 Units (Story Points): 20
 Intergrate connect 4 app and Minmax algorithm together.
+
 4:
 Title: Extra features
 Priority: 3
 Units (Story Points): 5
 Add extra features to connect 4 game, 5 in a row, ai vs ai, color selector
+
 5:
 Title: Create webpage and add app to page
 Priority: 3
