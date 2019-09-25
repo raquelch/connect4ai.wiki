@@ -8,6 +8,7 @@ This is where we will keep track of our meetings weekly.
 
 **9/18**
  * Met up and discussed what everyone's roles were in the creation of this project
+
 **9/20**
 * Met with Dr.Han and discussed what will be included in the user stories, as well as what each member plans to do on the project in the future. 
 
