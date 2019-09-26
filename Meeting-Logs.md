@@ -15,7 +15,7 @@ This is where we will keep track of our meetings weekly.
 **Week of 9/23 - 9/27**
 
 **9/23**
-*Met in our team and discussed what will be included in the code design, and how we will format it.
+* Met in our team and discussed what will be included in the code design, and how we will format it.
 
 **9/25**
 
