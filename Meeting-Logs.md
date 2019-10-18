@@ -24,6 +24,8 @@ This is where we will keep track of our meetings weekly.
 * User stories and Code Design complete
 **Week of 9/30 - 10/4**
 
+**Week of 9/30-10/4**
+
 **9/30**
 * Started testing code
 **10/2**
