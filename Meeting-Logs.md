@@ -18,15 +18,16 @@ This is where we will keep track of our meetings weekly.
 * Met in our team and discussed what will be included in the code design, and how we will format it.
 
 **9/25**
+* Started bring code segments together
 
 **9/27**
-
+* User stories and Code Design complete
 **Week of 9/30 - 10/4**
 
 **9/30**
-
+* Started testing code
 **10/2**
-
+* Started Phase 1 implementation
 **10/4**
 
 **Week of 10/7 - 10/11**
