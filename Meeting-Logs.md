@@ -34,8 +34,10 @@ This is where we will keep track of our meetings weekly.
 
 **10/7**
 *Phase 1 implementation
+
 **10/9**
 *Phase 1 implementation
+
 **10/11**
 *Phase 1 implementation
 
