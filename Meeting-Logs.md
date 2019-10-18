@@ -40,7 +40,7 @@ This is where we will keep track of our meetings weekly.
 **Week of 10/14 - 10/18**
 
 **10/14**
-
+*Finished phase 1 of code implementation
 **10/16**
 
 **10/18**
