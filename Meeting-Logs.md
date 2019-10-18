@@ -33,10 +33,11 @@ This is where we will keep track of our meetings weekly.
 **Week of 10/7 - 10/11**
 
 **10/7**
-
+*Phase 1 implementation
 **10/9**
-
+*Phase 1 implementation
 **10/11**
+*Phase 1 implementation
 
 **Week of 10/14 - 10/18**
 
@@ -45,9 +46,27 @@ This is where we will keep track of our meetings weekly.
 **10/16**
 
 **10/18**
+*Begin phase 1 demo presentation
 
+**Week of 10/21 - 10/25**
 
+**10/21**
+*Practice phase 1 demo presentation
 
+**10/23**
+*Practice phase 1 demo presentation
+
+**10/25**
+*Phase 1 Demo presentation to class
+
+**Week of 10/28 - 11/1**
+
+**10/28**
+*Begin phase 2 implementation
+
+**10/30**
+
+**11/01**
 
 
 
